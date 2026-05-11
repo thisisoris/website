@@ -33,7 +33,36 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 56px 20px 48px;
+      padding: 0 20px 48px;
+    }
+
+    /* ── Hero photo ── */
+    .hero-photo {
+      width: 100%;
+      max-width: 460px;
+      position: relative;
+      margin-bottom: 0;
+      animation: fadeIn 0.8s ease both;
+    }
+
+    .hero-photo img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 15%;
+      max-height: 520px;
+      border-radius: 0 0 24px 24px;
+    }
+
+    .hero-photo::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 55%;
+      background: linear-gradient(to bottom, transparent 0%, #ffffff 100%);
+      pointer-events: none;
     }
 
     /* ── Logo ── */
@@ -41,7 +70,8 @@
       width: 110px;
       height: 110px;
       margin-bottom: 18px;
-      animation: fadeUp 0.5s ease both;
+      margin-top: -20px;
+      animation: fadeUp 0.5s 0.4s ease both;
     }
 
     /* ── Name & tagline ── */
@@ -51,7 +81,7 @@
       letter-spacing: 4px;
       color: var(--dark);
       line-height: 1;
-      animation: fadeUp 0.5s 0.08s ease both;
+      animation: fadeUp 0.5s 0.5s ease both;
     }
 
     .tagline {
@@ -62,7 +92,7 @@
       color: var(--orange);
       margin-top: 6px;
       margin-bottom: 32px;
-      animation: fadeUp 0.5s 0.14s ease both;
+      animation: fadeUp 0.5s 0.58s ease both;
     }
 
     /* ── Orange card wrapping links ── */
@@ -164,9 +194,19 @@
       from { opacity: 0; transform: translateY(16px); }
       to   { opacity: 1; transform: translateY(0); }
     }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
   </style>
 </head>
 <body>
+
+  <!-- Hero photo — place photo.jpg in the same folder as this file -->
+  <div class="hero-photo">
+    <img src="photo.jpg" alt="Oris in the studio"/>
+  </div>
 
   <!-- Logo: orange circle with cream bars (inverted for white bg) -->
   <div class="logo-wrap">
