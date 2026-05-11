@@ -153,33 +153,6 @@
       flex-shrink: 0;
     }
 
-    /* ── Social icons (below card) ── */
-    .socials {
-      display: flex;
-      gap: 32px;
-      margin-top: 32px;
-      animation: fadeUp 0.5s 0.36s ease both;
-    }
-
-    .social-link {
-      color: #888;
-      transition: color 0.15s, transform 0.15s;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-      text-decoration: none;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-    .social-link:hover {
-      color: var(--orange);
-      transform: translateY(-3px);
-    }
-
     /* ── Footer ── */
     footer {
       margin-top: 28px;
@@ -242,15 +215,50 @@
   <!-- Orange card with links -->
   <div class="links-card">
 
-    <a class="link-btn" href="mailto:oris.wav@gmail.com">
+
+
+        <a class="link-btn" href="mailto:oris.wav@gmail.com">
       <span class="icon">
         <svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
           <rect width="24" height="24" rx="6" fill="#1c0c00"/>
-          <path d="M4 8l8 5 8-5" stroke="#ff7034" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-          <rect x="4" y="7" width="16" height="11" rx="2" stroke="#f5ede0" stroke-width="1.5" fill="none"/>
+          <path d="M4 8l8 5 8-5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <rect x="4" y="7" width="16" height="11" rx="2" stroke="#ffffff" stroke-width="1.5" fill="none"/>
         </svg>
       </span>
       <span class="label">Email Me</span>
+      <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <a class="link-btn" href="https://instagram.com/thisisoris" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="ig2" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#f09433"/>
+              <stop offset="25%" stop-color="#e6683c"/>
+              <stop offset="50%" stop-color="#dc2743"/>
+              <stop offset="75%" stop-color="#cc2366"/>
+              <stop offset="100%" stop-color="#bc1888"/>
+            </linearGradient>
+          </defs>
+          <rect width="24" height="24" rx="6" fill="url(#ig2)"/>
+          <rect x="6" y="6" width="12" height="12" rx="3.5" stroke="#fff" stroke-width="1.5" fill="none"/>
+          <circle cx="12" cy="12" r="3" stroke="#fff" stroke-width="1.5" fill="none"/>
+          <circle cx="17" cy="7" r="1" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="label">Instagram</span>
+      <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <a class="link-btn" href="https://tiktok.com/@iamoris" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <rect width="24" height="24" rx="6" fill="#010101"/>
+          <path d="M13 3h2.5a4 4 0 0 0 4 4v2.5a6.5 6.5 0 0 1-4-1.4V15a5 5 0 1 1-5-5v2.5a2.5 2.5 0 1 0 2.5 2.5V3z" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="label">TikTok</span>
       <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
 
@@ -299,27 +307,6 @@
       </span>
       <span class="label">YouTube</span>
       <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-
-  </div>
-
-  <!-- Social icons — Instagram & TikTok -->
-  <div class="socials" aria-label="Social media">
-
-    <a class="social-link" href="https://instagram.com/thisisoris" target="_blank" rel="noopener" aria-label="Instagram">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="2" y="2" width="20" height="20" rx="5.5" stroke="currentColor" stroke-width="1.8"/>
-        <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
-        <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
-      </svg>
-      Instagram
-    </a>
-
-    <a class="social-link" href="https://tiktok.com/@iamoris" target="_blank" rel="noopener" aria-label="TikTok">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M9 17a4 4 0 1 0 4-4V3h3a4 4 0 0 0 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      TikTok
     </a>
 
   </div>
