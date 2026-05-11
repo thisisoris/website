@@ -199,13 +199,23 @@
       from { opacity: 0; }
       to   { opacity: 1; }
     }
+
+    /* Fallback when photo.jpg is missing */
+    body.no-photo {
+      padding-top: 56px;
+    }
+
+    body.no-photo .logo-wrap {
+      margin-top: 0;
+    }
   </style>
 </head>
 <body>
 
   <!-- Hero photo — place photo.jpg in the same folder as this file -->
-  <div class="hero-photo">
-    <img src="photo.jpg" alt="Oris in the studio"/>
+  <div class="hero-photo" id="heroWrap">
+    <img src="photo.jpg" alt="Oris in the studio"
+         onerror="document.getElementById('heroWrap').style.display='none'; document.body.classList.add('no-photo');"/>
   </div>
 
   <!-- Logo: orange circle with cream bars (inverted for white bg) -->
