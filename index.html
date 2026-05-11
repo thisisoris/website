@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ORIS | Official</title>
+  <meta name="description" content="Producer · Artist · Creator"/>
+  <meta name="theme-color" content="#ff7034"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange:    #ff7034;
+      --cream:     #f5ede0;
+      --dark:      #1c0c00;
+      --muted:     #999;
+      --btn-bg:    #f5ede0;
+      --btn-hover: #ffffff;
+    }
+
+    html, body {
+      min-height: 100%;
+      background: #ffffff;
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--dark);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 56px 20px 48px;
+    }
+
+    /* ── Logo ── */
+    .logo-wrap {
+      width: 110px;
+      height: 110px;
+      margin-bottom: 18px;
+      animation: fadeUp 0.5s ease both;
+    }
+
+    /* ── Name & tagline ── */
+    .name {
+      font-family: 'Bebas Neue', Impact, sans-serif;
+      font-size: 64px;
+      letter-spacing: 4px;
+      color: var(--dark);
+      line-height: 1;
+      animation: fadeUp 0.5s 0.08s ease both;
+    }
+
+    .tagline {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-top: 6px;
+      margin-bottom: 32px;
+      animation: fadeUp 0.5s 0.14s ease both;
+    }
+
+    /* ── Orange card wrapping links ── */
+    .links-card {
+      width: 100%;
+      max-width: 460px;
+      background: var(--orange);
+      border-radius: 28px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      animation: fadeUp 0.5s 0.18s ease both;
+    }
+
+    /* ── Link buttons ── */
+    .link-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--btn-bg);
+      color: var(--dark);
+      text-decoration: none;
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background 0.15s, transform 0.15s, box-shadow 0.15s;
+    }
+
+    .link-btn:hover {
+      background: var(--btn-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    }
+
+    .link-btn:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+
+    .link-btn .icon {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .link-btn .label {
+      flex: 1;
+      text-align: center;
+    }
+
+    .link-btn .arrow {
+      opacity: 0.3;
+      flex-shrink: 0;
+    }
+
+    /* ── Social icons (below card) ── */
+    .socials {
+      display: flex;
+      gap: 32px;
+      margin-top: 32px;
+      animation: fadeUp 0.5s 0.36s ease both;
+    }
+
+    .social-link {
+      color: #888;
+      transition: color 0.15s, transform 0.15s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .social-link:hover {
+      color: var(--orange);
+      transform: translateY(-3px);
+    }
+
+    /* ── Footer ── */
+    footer {
+      margin-top: 28px;
+      font-size: 11px;
+      letter-spacing: 1px;
+      color: var(--muted);
+      animation: fadeUp 0.5s 0.42s ease both;
+    }
+
+    /* ── Animation ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo: orange circle with cream bars (inverted for white bg) -->
+  <div class="logo-wrap">
+    <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <clipPath id="logoClip">
+          <circle cx="120" cy="120" r="118"/>
+        </clipPath>
+      </defs>
+      <circle cx="120" cy="120" r="120" fill="#ff7034"/>
+      <g clip-path="url(#logoClip)">
+        <rect x="26"  y="98"  width="20" height="44"  rx="10" fill="#f5ede0"/>
+        <rect x="54"  y="76"  width="20" height="88"  rx="10" fill="#f5ede0"/>
+        <rect x="82"  y="54"  width="20" height="132" rx="10" fill="#f5ede0"/>
+        <rect x="110" y="32"  width="20" height="176" rx="10" fill="#f5ede0"/>
+        <rect x="138" y="54"  width="20" height="132" rx="10" fill="#f5ede0"/>
+        <rect x="166" y="76"  width="20" height="88"  rx="10" fill="#f5ede0"/>
+        <rect x="194" y="98"  width="20" height="44"  rx="10" fill="#f5ede0"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Name -->
+  <h1 class="name">ORIS</h1>
+  <p class="tagline">Producer &middot; Artist</p>
+
+  <!-- Orange card with links -->
+  <div class="links-card">
+
+    <a class="link-btn" href="https://open.spotify.com/artist/PLACEHOLDER" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="12" r="12" fill="#1DB954"/>
+          <path d="M7 15.5c2.8-1.1 6.2-1 8.8.4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M6.2 12.8c3.4-1.3 7.4-1.2 10.6.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M5.5 10c4-1.5 8.6-1.4 12.3.6" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="label">Spotify</span>
+      <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <a class="link-btn" href="https://music.apple.com/artist/PLACEHOLDER" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <rect width="24" height="24" rx="6" fill="#fc3c44"/>
+          <path d="M15.5 6.5v7a2.5 2.5 0 1 1-1.5-2.29V8.5l-5 1.25V16a2.5 2.5 0 1 1-1.5-2.29V7.25L15.5 6.5z" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="label">Apple Music</span>
+      <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <a class="link-btn" href="https://soundcloud.com/PLACEHOLDER" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <rect width="24" height="24" rx="6" fill="#ff5500"/>
+          <path d="M3.5 13.5a1 1 0 0 0 1 1h12a2 2 0 0 0 0-4 3.5 3.5 0 0 0-6.5-1.8A1.5 1.5 0 0 0 8 10.5" stroke="#fff" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+          <path d="M5 14.5v-2M7 14.5v-3" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="label">SoundCloud</span>
+      <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <a class="link-btn" href="https://www.beatstars.com/PLACEHOLDER" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <rect width="24" height="24" rx="6" fill="#1c0c00"/>
+          <path d="M12 4l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 15.6l-5 3.6 1.9-5.8L4 9.8h6.1L12 4z" fill="#ff7034"/>
+        </svg>
+      </span>
+      <span class="label">BeatStars — License Beats</span>
+      <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <a class="link-btn" href="https://youtube.com/@PLACEHOLDER" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <rect width="24" height="24" rx="6" fill="#FF0000"/>
+          <path d="M10 8.5l6 3.5-6 3.5V8.5z" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="label">YouTube</span>
+      <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+  </div>
+
+  <!-- Social icons — Instagram & TikTok -->
+  <div class="socials" aria-label="Social media">
+
+    <a class="social-link" href="https://instagram.com/thisisoris" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="2" y="2" width="20" height="20" rx="5.5" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+      </svg>
+      Instagram
+    </a>
+
+    <a class="social-link" href="https://tiktok.com/@iamoris" target="_blank" rel="noopener" aria-label="TikTok">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M9 17a4 4 0 1 0 4-4V3h3a4 4 0 0 0 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      TikTok
+    </a>
+
+  </div>
+
+  <footer>&copy; 2026 ORIS &mdash; All rights reserved</footer>
+
+</body>
+</html>

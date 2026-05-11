@@ -1,0 +1,162 @@
+{
+  "_comment": "ORIS — Music Website Config v0.1 (first draft). Replace all placeholder URLs before launch.",
+
+  "meta": {
+    "title": "ORIS | Official",
+    "description": "Producer · Artist · Creator",
+    "url": "https://yourdomain.com",
+    "ogImage": "/assets/og-image.jpg",
+    "favicon": "/assets/favicon.png",
+    "themeColor": "#ff7034"
+  },
+
+  "brand": {
+    "name": "ORIS",
+    "tagline": "Producer · Artist · Creator",
+    "logo": "/assets/oris-logo.svg",
+    "colors": {
+      "primary": "#ff7034",
+      "background": "#ff7034",
+      "surface": "#1c0c00",
+      "surfaceAlt": "#2a1200",
+      "text": "#f5ede0",
+      "textMuted": "#c9a882",
+      "accent": "#ff9a60",
+      "buttonBg": "#f5ede0",
+      "buttonText": "#1c0c00",
+      "buttonHover": "#ffffff"
+    },
+    "fonts": {
+      "heading": {
+        "family": "Bebas Neue",
+        "fallback": "Impact, sans-serif",
+        "source": "https://fonts.google.com/specimen/Bebas+Neue"
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "system-ui, sans-serif",
+        "source": "https://fonts.google.com/specimen/Inter"
+      }
+    }
+  },
+
+  "hero": {
+    "displayName": "ORIS",
+    "subheading": "Producer · Artist · Creator",
+    "bio": "",
+    "showLogo": true,
+    "showAvatar": false,
+    "avatar": "/assets/photo.jpg"
+  },
+
+  "links": [
+    {
+      "id": "spotify",
+      "label": "Spotify",
+      "sublabel": "Stream my music",
+      "url": "https://open.spotify.com/artist/PLACEHOLDER",
+      "icon": "spotify",
+      "style": "primary",
+      "active": true
+    },
+    {
+      "id": "apple_music",
+      "label": "Apple Music",
+      "sublabel": "Stream on Apple",
+      "url": "https://music.apple.com/artist/PLACEHOLDER",
+      "icon": "apple",
+      "style": "primary",
+      "active": true
+    },
+    {
+      "id": "soundcloud",
+      "label": "SoundCloud",
+      "sublabel": "Free listening",
+      "url": "https://soundcloud.com/PLACEHOLDER",
+      "icon": "soundcloud",
+      "style": "primary",
+      "active": true
+    },
+    {
+      "id": "beatstars",
+      "label": "BeatStars",
+      "sublabel": "License my beats",
+      "url": "https://www.beatstars.com/PLACEHOLDER",
+      "icon": "music",
+      "style": "primary",
+      "active": true
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "sublabel": "Videos & visuals",
+      "url": "https://youtube.com/@PLACEHOLDER",
+      "icon": "youtube",
+      "style": "secondary",
+      "active": true
+    },
+    {
+      "id": "tidal",
+      "label": "Tidal",
+      "sublabel": "Hi-Fi streaming",
+      "url": "https://tidal.com/browse/artist/PLACEHOLDER",
+      "icon": "tidal",
+      "style": "secondary",
+      "active": false
+    },
+    {
+      "id": "amazon_music",
+      "label": "Amazon Music",
+      "sublabel": "Stream on Amazon",
+      "url": "https://music.amazon.com/artists/PLACEHOLDER",
+      "icon": "amazon",
+      "style": "secondary",
+      "active": false
+    }
+  ],
+
+  "social": [
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/PLACEHOLDER",
+      "active": true
+    },
+    {
+      "platform": "tiktok",
+      "label": "TikTok",
+      "url": "https://tiktok.com/@PLACEHOLDER",
+      "active": true
+    },
+    {
+      "platform": "twitter",
+      "label": "X / Twitter",
+      "url": "https://x.com/PLACEHOLDER",
+      "active": true
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook",
+      "url": "https://facebook.com/PLACEHOLDER",
+      "active": false
+    }
+  ],
+
+  "layout": {
+    "style": "centered-stack",
+    "maxWidth": "480px",
+    "buttonShape": "rounded",
+    "buttonRadius": "12px",
+    "spacing": "comfortable",
+    "logoSize": "large",
+    "showSublabels": true,
+    "showSocialIcons": true,
+    "showFooter": true,
+    "animateIn": true
+  },
+
+  "footer": {
+    "copyright": "© 2026 ORIS. All rights reserved.",
+    "showPoweredBy": false
+  }
+}
